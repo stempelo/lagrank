@@ -140,4 +140,4 @@ source ./.env
 set +a
 ```
 
-L'invio avviene quando si esegue uno dei due script email. Il repository non contiene una configurazione di pianificazione. La verifica locale ha coperto il ranking e la resa HTML. I download e l'invio SMTP effettivo sono descritti a partire dal sorgente.
+L'invio avviene quando si esegue uno dei due script email. Per pianificare l'aggiornamento e il report, consulta la [guida a cron](LagRank-cron.md). La verifica locale ha coperto il ranking e la resa HTML. I download e l'invio SMTP effettivo sono descritti a partire dal sorgente.
