@@ -21,3 +21,4 @@ wheels/
 # Local configuration
 .env
 .env.*
+!/.env.example

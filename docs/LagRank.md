@@ -126,4 +126,18 @@ PY
 | `LAGRANK_SMTP_TO` | Uno o più indirizzi destinatari, separati da virgola. |
 | `LAGRANK_SMTP_APP_PASSWORD` | Password applicativa dell'account mittente. |
 
-Imposta i valori nell'ambiente del processo che esegue lo script. L'invio avviene quando si esegue uno dei due script email. Il repository non contiene una configurazione di pianificazione. La verifica locale ha coperto il ranking e la resa HTML. I download e l'invio SMTP effettivo sono descritti a partire dal sorgente.
+Copia il [modello `.env.example`](../.env.example) in un file locale `.env` se non ne hai già uno. Compila i valori tra virgolette. Git ignora `.env` e include il modello con i campi vuoti.
+
+```bash
+cp -n .env.example .env
+```
+
+Dopo aver compilato `.env`, carica le variabili nella shell Bash prima di eseguire lo script desiderato.
+
+```bash
+set -a
+source ./.env
+set +a
+```
+
+L'invio avviene quando si esegue uno dei due script email. Il repository non contiene una configurazione di pianificazione. La verifica locale ha coperto il ranking e la resa HTML. I download e l'invio SMTP effettivo sono descritti a partire dal sorgente.
