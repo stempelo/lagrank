@@ -1,0 +1,23 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local data and generated reports
+/prices_csv/
+/tickers.csv
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+/report-demo.html
+
+# Local configuration
+.env
+.env.*
